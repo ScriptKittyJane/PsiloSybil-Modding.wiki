@@ -1,3 +1,3 @@
-* [[Home]]
-* [[Resources]]
-* [[Getting Started]]
+### [[Home]]
+### [[Resources]]
+### [[Getting Started]]
